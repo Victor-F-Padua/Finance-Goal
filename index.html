@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance Goal</title>
+</head>
+
+<body class="dark">
+    <main>
+        <div class="container">
+            <section class="calculator">
+                
+                <button id="toggleTheme" class="theme-btn">🌙</button>
+                <p id="themeFeedback" class="theme-feedback"></p>
+                <h1>Finance Goal</h1>
+                <h2>Descubra quanto tempo falta para atingir sua meta financeira</h2>
+                
+                <form>
+                    <label for="income">Renda mensal</label>
+                    <input id="income" type="number">
+
+                    <label for="expenses">Gastos fixos mensais</label>
+                    <input id="expenses" type="number">
+
+                    <label for="goal">Valor da meta</label>
+                    <input id="goal" type="number">
+
+                    <label for="percentage">% que deseja guardar</label>
+                    <input id="percentage" type="number">
+
+                    <button id="mainButton" type="button" onclick="CalculateGoal()">
+                        Calcular
+                    </button>
+                </form>
+
+                <div id="result"></div>
+            </section>
+        </div>
+    </main>
+
+</body>
+<script src="script.js"></script>
+
+</html>
