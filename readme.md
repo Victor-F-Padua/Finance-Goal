@@ -2,7 +2,7 @@
 
 **Finance Goal** é um micro-produto financeiro que ajuda pessoas a entenderem quanto podem guardar por mês e em quanto tempo alcançar uma meta financeira, com base na sua realidade atual.
 
-🔗 **Live Demo:** https://victor-f-padua.github.io/finance-goal/
+🔗 **Live Demo:** https://victor-f-padua.github.io/Finance-Goal/
 
 > Projeto focado em transformar números em decisões financeiras reais.
 
